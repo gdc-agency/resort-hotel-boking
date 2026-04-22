@@ -120,7 +120,7 @@ const Navbar5 = () => {
               <div className=" w-28  ">
                 <Link to="/">
                   <img
-                    src="/images/home-5/logo.png"
+                    src="/images/home-5/logo-1.png"
                     className=""
                     alt="website_logo"
                   />
